@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment</title>
+
+    <link rel="stylesheet" href="book-appointment.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<section id="book-appointment">
+
+    <div class="appointment-container">
+
+        <div class="header">
+            <i class="fas fa-tooth"></i>
+            <h2>Book Your Appointment</h2>
+            <p>
+                Schedule your visit with East Wood Dental Clinic.
+                Our team is ready to help you achieve a healthier smile.
+            </p>
+        </div>
+
+        <form action="book.appointment.php" method="POST">
+
+            <div class="input-group">
+                <label><i class="fas fa-user"></i> Username</label>
+                <input type="text" name="username" required>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-lock"></i> Password</label>
+                <input type="password" name="password" required>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-id-card"></i> ID Number</label>
+                <input type="text" name="id" required>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-envelope"></i> Email</label>
+                <input type="email" name="email" required>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-phone"></i> Phone Number</label>
+                <input type="tel" name="phone" required>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-users"></i> Select Patient</label>
+                <select name="patient" required>
+                    <option value="">Choose Patient</option>
+                    <option>Patient 1</option>
+                    <option>Patient 2</option>
+                    <option>Patient 3</option>
+                    <option>Patient 4</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-calendar"></i> Appointment Date</label>
+                <input type="date" name="appointment_date" required>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-clock"></i> Preferred Time</label>
+                <input type="time" name="appointment_time" required>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-tooth"></i> Treatment Type</label>
+                <select name="treatment">
+                    <option>General Checkup</option>
+                    <option>Teeth Cleaning</option>
+                    <option>Tooth Extraction</option>
+                    <option>Root Canal</option>
+                    <option>Dental Filling</option>
+                    <option>Teeth Whitening</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-comment-medical"></i> Notes / Symptoms</label>
+                <textarea
+                    name="notes"
+                    rows="4"
+                    placeholder="Describe any symptoms or special requests..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                <i class="fas fa-calendar-check"></i>
+                Book Appointment
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</body>
+</html>
